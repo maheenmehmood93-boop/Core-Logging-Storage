@@ -3,4 +3,5 @@ data/
 *.pem
 *.key
 *.crt
+*.csv
 __pycache__/
